@@ -28,7 +28,7 @@ work fully offline.
 
 ## Download
 
-The latest installer is published on the [Releases](releases) page — download
+The latest installer is published on the [Releases](https://github.com/CloseUpLabs/closeup-photo-viewer/releases) page — download
 `CloseUp-Setup-<version>.exe` and run it. Installation is per-user: no
 administrator rights are required. The `.sha256` file next to the installer
 holds its checksum.
@@ -50,7 +50,7 @@ you activate a purchased license key in **Settings → License**.
 ## Support
 
 - Found a bug or have a feature request? Open an issue in the
-  [issue tracker](issues).
+  [issue tracker](https://github.com/CloseUpLabs/closeup-photo-viewer/issues).
 - Email: [closeup.support@gmail.com](mailto:closeup.support@gmail.com) —
   we reply within 48 hours.
 
