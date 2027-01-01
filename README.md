@@ -47,8 +47,8 @@ activate a purchased license key in **Settings → License**.
 
 - Bug reports and feature requests: open an issue in the
   [issue tracker](https://github.com/CloseUpLabs/closeup-photo-viewer/issues).
-- Email: [closeup.support@gmail.com](mailto:closeup.support@gmail.com) —
-  we usually reply within 48 hours.
+- Email: [closeup.support@gmail.com](mailto:closeup.support@gmail.com).
+  We usually reply within 48 hours.
 
 ## About
 
